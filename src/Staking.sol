@@ -60,9 +60,7 @@ contract Staking {
 
         if (st.amount > 0) {
             uint256 timeDiff = block.timestamp - st.lastUpdated;
-            uint256 reward =
-                (st.amount * REWARD_RATE * timeDiff) /
-                (365 days * 100);
+            uint256 reward = (st.amount * REWARD_RATE * timeDiff) / (365 days * 100);
 
             st.rewardDebt += reward;
         }
