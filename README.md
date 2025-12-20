@@ -97,7 +97,7 @@ Example deployment details:
 ## 🔗 Links
 
 * GitHub Repository: [https://github.com/pushkaran23/erc20-staking-foundry](https://github.com/pushkaran23/erc20-staking-foundry)
-* Project write-up (LinkedIn): *to be added*
+* Project write-up (LinkedIn):[https://www.linkedin.com/posts/pushkaran_blockchain-solidity-web3-activity-7408047912032636929-qlWu]
 
 ---
 
